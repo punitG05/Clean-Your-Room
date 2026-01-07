@@ -1,0 +1,992 @@
+{
+  "name": "bedroom",
+  "description": "Your cozy bedroom with wooden floors and blue walls. A large desk sits against the left wall, your bed is centered, and a seating area with a sofa and coffee table is on the right. Books line a tall bookshelf, and two windows let in natural light.",
+  "imagePath": "images/bedroom/bedroom_background.png",
+  "isStartingLocation": true,
+  "isEndingLocation": false,
+  "objects": [
+    {
+      "name": "bedroom_toy_car",
+      "description": "A small red toy car. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/red_car_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_blue_toy_car",
+      "description": "A small blue toy car. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/blue_car_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_green_toy_car",
+      "description": "A small green toy car. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/green_car_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_yellow_toy_car",
+      "description": "A small yellow toy car. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/yellow_car_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_blue_lego_toy",
+      "description": "A blue LEGO block. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/blue_lego_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_green_lego_toy",
+      "description": "A green LEGO block. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/green_lego_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_red_lego_toy",
+      "description": "A red LEGO block. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/red_lego_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_yellow_lego_toy",
+      "description": "A yellow LEGO block. It belongs in the toy bin in the wardrobe.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "imagePath": "images/messy_objects/yellow_lego_toy.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_teddy_bear",
+      "description": "Mr. Snuggles! Your favorite teddy bear since you were little. His fur is a bit worn but he's still the best.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "soft"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_dirty_shirt",
+      "description": "A wrinkled blue shirt with what looks like pizza sauce on it. Mom would NOT be happy seeing this on the floor. It needs to go in the laundry bin.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "imagePath": "images/messy_objects/blue_shirt_dirty.png",
+      "dropTargets": ["laundry_bin", "laundry"],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_green_dirty_shirt",
+      "description": "A wrinkled green shirt with stains on it. It needs to go in the laundry bin.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "imagePath": "images/messy_objects/green_shirt_dirty.png",
+      "dropTargets": ["laundry_bin", "laundry"],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_purple_dirty_shirt",
+      "description": "A wrinkled purple shirt that's seen better days. It needs to go in the laundry bin.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "imagePath": "images/messy_objects/purple_shirt_dirty.png",
+      "dropTargets": ["laundry_bin", "laundry"],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_yellow_dirty_shirt",
+      "description": "A wrinkled yellow shirt with some dirt on it. It needs to go in the laundry bin.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "imagePath": "images/messy_objects/yellow_shirt_dirty.png",
+      "dropTargets": ["laundry_bin", "laundry"],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_dirty_jeans",
+      "description": "A pair of dirty jeans with grass stains. They need to go in the laundry bin.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "imagePath": "images/messy_objects/jeans_dirty.png",
+      "dropTargets": ["laundry_bin", "laundry"],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_dirty_shorts",
+      "description": "A pair of dirty shorts. They need to go in the laundry bin.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "imagePath": "images/messy_objects/shorts_dirty.png",
+      "dropTargets": ["laundry_bin", "laundry"],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_plate",
+      "description": "A dirty plate that should have been taken to the kitchen. You should probably put it in the trash or take it to the kitchen.",
+      "canPickup": true,
+      "attributes": [
+        "dish",
+        "mess"
+      ],
+      "imagePath": "images/messy_objects/plate.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_backpack",
+      "description": "Your trusty school backpack, looking a bit lumpy. Wait... there's something inside you forgot about!",
+      "canPickup": true,
+      "attributes": [
+        "container"
+      ],
+      "containedObjects": [
+        {
+          "name": "bedroom_comic_book",
+          "description": "Issue #47 of 'Super Squad'! A classic comic book.",
+          "canPickup": true,
+          "attributes": [
+            "book",
+            "reading"
+          ],
+          "containedObjects": []
+        }
+      ]
+    },
+    {
+      "name": "bedroom_trash_can",
+      "description": "A small grey trash can. Useful for disposing of small items.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage",
+        "trashcan"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_desk",
+      "description": "Your large wooden desk with two drawers. Homework papers and a potted plant sit on top. It's seen many late-night study sessions.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "desk"
+      ],
+      "containedObjects": [
+        {
+          "name": "bedroom_desk_plant",
+          "description": "A small potted plant on your desk. It adds a touch of green to your workspace.",
+          "canPickup": false,
+          "attributes": [
+            "furniture",
+            "decoration"
+          ],
+          "containedObjects": []
+        }
+      ]
+    },
+    {
+      "name": "bedroom_phone",
+      "description": "Your smartphone sitting on the desk. The screen shows a text from Mom: 'Clean your room!' Text her for hints if you're stuck.",
+      "canPickup": false,
+      "attributes": [
+        "electronic",
+        "hint"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_desk_chair",
+      "description": "A dark brown chair tucked under your desk.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_drawer",
+      "description": "A drawer in the desk.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container"
+      ],
+      "containedObjects": [
+        {
+          "name": "diary",
+          "description": "Your personal diary. You should probably put this away somewhere safe, like in a drawer.",
+          "canPickup": true,
+          "attributes": [
+            "book",
+            "personal"
+          ],
+          "imagePath": "images/messy_objects/book_1.png",
+          "containedObjects": []
+        }
+      ]
+    },
+    {
+      "name": "bedroom_dust_pile",
+      "description": "A fluffy pile of dust bunnies and dirt in the corner. It's making you want to sneeze. The broom should take care of this.",
+      "canPickup": false,
+      "attributes": [
+        "mess",
+        "dirt"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_bed",
+      "description": "Your cozy bed with a dark brown frame, light blue blanket, and white pillow. Wait... is that something poking out from under the pillow?",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "bed"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_nightstand",
+      "description": "A small wooden nightstand with two drawers, sitting beside your bed.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container"
+      ],
+      "containedObjects": [
+        {
+          "name": "bedroom_lamp_1",
+          "description": "A desk lamp sitting on the nightstand. It gives off a warm glow.",
+          "canPickup": false,
+          "attributes": [
+            "furniture",
+            "light"
+          ],
+          "containedObjects": []
+        }
+      ]
+    },
+    {
+      "name": "bedroom_tall_dresser",
+      "description": "A tall wooden dresser with four drawers, positioned to the right of your bed.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage",
+        "dresser"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_wardrobe",
+      "description": "A tall wooden wardrobe with two doors. Your clothes and toy bin are inside.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage",
+        "wardrobe"
+      ],
+      "containedObjects": [
+        {
+          "name": "bedroom_toy_bin",
+          "description": "A large plastic bin for storing toys. Drop toys here to organize them.",
+          "canPickup": false,
+          "attributes": [
+            "container",
+            "storage",
+            "toybox"
+          ],
+          "containedObjects": []
+        }
+      ]
+    },
+    {
+      "name": "bedroom_laundry_bin",
+      "description": "A laundry bin for dirty clothes. Drop dirty clothes here to clean them up.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage",
+        "laundry",
+        "laundry_bin",
+        "basket"
+      ],
+      "imagePath": "images/bedroom/laundry bin.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_bookshelf",
+      "description": "A tall wooden bookshelf filled with colorful books - blue, green, purple, and red spines line the shelves.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_potted_plant",
+      "description": "A potted plant with green leaves in a brown pot. It adds life to the room.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_coffee_table",
+      "description": "A light brown coffee table in the seating area. Perfect for placing items or playing games.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_sofa",
+      "description": "A light blue sofa in the seating area. A comfortable place to relax or read.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "seating"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_lamp_2",
+      "description": "A desk lamp sitting on the nightstand. It gives off a warm glow.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "light"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_lamp2",
+      "description": "Another desk lamp. It provides additional lighting.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "light"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_border",
+      "description": "A decorative border.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "imagePath": "images/bedroom/border.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_trash_1",
+      "description": "A piece of trash on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "trash",
+        "messy"
+      ],
+      "imagePath": "images/messy_objects/trash_1.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_trash_2",
+      "description": "A piece of trash on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "trash",
+        "messy"
+      ],
+      "imagePath": "images/messy_objects/trash_2.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_trash_3",
+      "description": "A piece of trash on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "trash",
+        "messy"
+      ],
+      "imagePath": "images/messy_objects/trash_3.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_trash_4",
+      "description": "A piece of trash on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "trash",
+        "messy"
+      ],
+      "imagePath": "images/messy_objects/trash_4.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_book_7",
+      "description": "A book lying on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "imagePath": "images/messy_objects/book_3.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_book_9",
+      "description": "A book lying on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "imagePath": "images/messy_objects/book_2.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_book_10",
+      "description": "A book lying on the floor.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "imagePath": "images/messy_objects/book_4.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_jeans_clean",
+      "description": "A pair of clean jeans.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "clean"
+      ],
+      "imagePath": "images/messy_objects/jeans_clean.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_shorts_clean",
+      "description": "A pair of clean shorts.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "clean"
+      ],
+      "imagePath": "images/messy_objects/shorts_clean.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_blue_top_clean",
+      "description": "A clean blue top.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "clean"
+      ],
+      "imagePath": "images/messy_objects/blue_top_clean.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_purple_top_clean",
+      "description": "A clean purple top.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "clean"
+      ],
+      "imagePath": "images/messy_objects/purple_top_clean.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_brown_stain_7",
+      "description": "A brown stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "imagePath": "images/messy_objects/brown_stain_1.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_brown_stain_8",
+      "description": "A brown stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "imagePath": "images/messy_objects/brown_stain_2.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_toy_box",
+      "description": "A toy box on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "container",
+        "toybox"
+      ],
+      "imagePath": "images/messy_objects/toy_box.png",
+      "containedObjects": []
+    },
+    {
+      "name": "bedroom_lock",
+      "description": "A small lock securing the drawer.",
+      "canPickup": false,
+      "attributes": [
+        "tool",
+        "small",
+        "lock"
+      ],
+      "imagePath": "images/messy_objects/lock.png",
+      "containedObjects": []
+    }
+  ],
+  "connections": [
+    { 
+      "label": "Living Room",
+      "targetLocation": "living_room"
+    },
+    {
+      "label": "Bathroom",
+      "targetLocation": "bathroom"
+    }
+  ],
+  "characters": [
+    "Mom",
+    "Dog"
+  ],
+  "coordinates": {
+    "roomDimensions": {
+      "width": 650,
+      "imagePath": "images/bedroom/bedroom_background.png",
+      "description": "Reference width in pixels; height is calculated from background image aspect ratio"
+    },
+    "walkableArea": {
+      "minX": 15,
+      "maxX": "width-50",
+      "minY": 100,
+      "maxY": "height-15",
+      "description": "Player can walk to left/right/bottom borders, but not at the top wall area. maxX references room width, maxY references room height."
+    },
+    "furniture": {
+      "bedroom_trash_can": {
+        "name": "bedroom_trash_can",
+        "x": 168,
+        "y": 107,
+        "displayWidth": 25,
+        "imagePath": "images/bedroom/trash_can.png"
+      },
+      "bedroom_desk": {
+        "name": "bedroom_desk",
+        "x": 55,
+        "y": 80,
+        "displayWidth": 90,
+        "imagePath": "images/bedroom/desk_1.png"
+      },
+      "bedroom_desk_chair": {
+        "name": "bedroom_desk_chair",
+        "x": 70,
+        "y": 130,
+        "displayWidth": 30,
+        "imagePath": "images/bedroom/desk_chair_1.png"
+      },
+      "bedroom_desk_plant": {
+        "name": "bedroom_desk_plant",
+        "x": 120,
+        "y": 85,
+        "z": 1,
+        "displayWidth": 18,
+        "imagePath": "images/bedroom/plant.png"
+      },
+      "bedroom_phone": {
+        "name": "bedroom_phone",
+        "x": 120,
+        "y": 80,
+        "displayWidth": 14,
+        "imagePath": "images/messy_objects/phone.png"
+      },
+      "bedroom_bed": {
+        "name": "bedroom_bed",
+        "x": 299,
+        "y": 84,
+        "displayWidth": 43,
+        "imagePath": "images/bedroom/bed_made.png"
+      },
+      "bedroom_nightstand": {
+        "name": "bedroom_nightstand",
+        "x": 240,
+        "y": 84,
+        "displayWidth": 50,
+        "imagePath": "images/bedroom/nightstand.png"
+      },
+      "bedroom_lamp_2": {
+        "name": "bedroom_lamp_2",
+        "x": 64,
+        "y": 64,
+        "z": 1,
+        "displayWidth": 30,
+        "imagePath": "images/bedroom/lamp.png"
+      },
+      "bedroom_lamp2": {
+        "name": "bedroom_lamp2",
+        "x": 250,
+        "y": 65,
+        "z": 1,
+        "displayWidth": 18,
+        "imagePath": "images/bedroom/lamp2.png"
+      },
+      "bedroom_tall_dresser": {
+        "name": "bedroom_tall_dresser",
+        "x": 350,
+        "y": 70,
+        "displayWidth": 52,
+        "imagePath": "images/bedroom/dresser.png"
+      },
+      "bedroom_wardrobe": {
+        "name": "bedroom_wardrobe",
+        "x": 410,
+        "y": 64,
+        "displayWidth": 52,
+        "imagePath": "images/bedroom/wardrobe.png"
+      },
+      "bedroom_laundry_bin": {
+        "name": "bedroom_laundry_bin",
+        "x": 465,
+        "y": 100,
+        "displayWidth": 35,
+        "imagePath": "images/bedroom/laundry bin.png"
+      },
+      "bedroom_toy_bin": {
+        "name": "bedroom_toy_bin",
+        "x": 425,
+        "y": 80,
+        "displayWidth": 32
+      },
+      "bedroom_bookshelf": {
+        "name": "bedroom_bookshelf",
+        "x": 468,
+        "y": 180,
+        "displayWidth": 61,
+        "imagePath": "images/bedroom/bookshelf_1.png"
+      },
+      "bedroom_potted_plant": {
+        "name": "bedroom_potted_plant",
+        "x": 536,
+        "y": 195,
+        "displayWidth": 44,
+        "imagePath": "images/bedroom/plant.png"
+      },
+      "bedroom_coffee_table": {
+        "name": "bedroom_coffee_table",
+        "x": 470,
+        "y": 282,
+        "displayWidth": 58,
+        "imagePath": "images/bedroom/coffee_table.png"
+      },
+      "bedroom_sofa": {
+        "name": "bedroom_sofa",
+        "x": 540,
+        "y": 264,
+        "displayWidth": 42,
+        "imagePath": "images/bedroom/sofa.png"
+      },
+      "bedroom_border": {
+        "name": "bedroom_border",
+        "x": 44,
+        "y": 216,
+        "displayWidth": 124,
+        "imagePath": "images/bedroom/border.png"
+      }
+    },
+    "scatteredItems": {
+      "bedroom_blue_lego_toy": {
+        "name": "bedroom_blue_lego_toy",
+        "x": 77,
+        "y": 189,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/blue_lego_toy.png",
+        "rotation": 0
+      },
+      "bedroom_blue_top_clean": {
+        "name": "bedroom_blue_top_clean",
+        "x": 340,
+        "y": 180,
+        "displayWidth": 27,
+        "imagePath": "images/messy_objects/blue_top_clean.png",
+        "rotation": 90
+      },
+      "bedroom_book_10": {
+        "name": "bedroom_book_10",
+        "x": 469,
+        "y": 122,
+        "displayWidth": 18,
+        "imagePath": "images/messy_objects/book_4.png",
+        "rotation": 270
+      },
+      "bedroom_book_7": {
+        "name": "bedroom_book_7",
+        "x": 429,
+        "y": 280,
+        "displayWidth": 18,
+        "imagePath": "images/messy_objects/book_3.png",
+        "rotation": 270
+      },
+      "bedroom_book_9": {
+        "name": "bedroom_book_9",
+        "x": 138,
+        "y": 187,
+        "displayWidth": 18,
+        "imagePath": "images/messy_objects/book_2.png",
+        "rotation": 180
+      },
+      "bedroom_brown_stain_7": {
+        "name": "bedroom_brown_stain_7",
+        "x": 278,
+        "y": 317,
+        "displayWidth": 54,
+        "imagePath": "images/messy_objects/brown_stain_1.png",
+        "rotation": 0
+      },
+      "bedroom_brown_stain_8": {
+        "name": "bedroom_brown_stain_8",
+        "x": 376,
+        "y": 199,
+        "displayWidth": 39,
+        "imagePath": "images/messy_objects/brown_stain_2.png",
+        "rotation": 180
+      },
+      "bedroom_dirty_jeans": {
+        "name": "bedroom_dirty_jeans",
+        "x": 301,
+        "y": 340,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/jeans_dirty.png",
+        "rotation": 270
+      },
+      "bedroom_green_toy_car": {
+        "name": "bedroom_green_toy_car",
+        "x": 210,
+        "y": 218,
+        "displayWidth": 28,
+        "imagePath": "images/messy_objects/green_car_toy.png",
+        "rotation": 0
+      },
+      "bedroom_green_dirty_shirt": {
+        "name": "bedroom_green_dirty_shirt",
+        "x": 322,
+        "y": 251,
+        "displayWidth": 27,
+        "imagePath": "images/messy_objects/green_shirt_dirty.png",
+        "rotation": 0
+      },
+      "bedroom_green_lego_toy": {
+        "name": "bedroom_green_lego_toy",
+        "x": 486,
+        "y": 147,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/green_lego_toy.png",
+        "rotation": 0
+      },
+      "bedroom_jeans_clean": {
+        "name": "bedroom_jeans_clean",
+        "x": 308,
+        "y": 193,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/jeans_clean.png",
+        "rotation": 0
+      },
+      "bedroom_drawer": {
+        "name": "bedroom_drawer",
+        "x": 80,
+        "y": 95,
+        "displayWidth": 30,
+        "imagePath": "images/drawer.png",
+        "rotation": 0
+      },
+      "bedroom_lock": {
+        "name": "bedroom_lock",
+        "x": 260,
+        "y": 125,
+        "displayWidth": 11,
+        "imagePath": "images/messy_objects/lock.png",
+        "rotation": 0
+      },
+      "bedroom_plate": {
+        "name": "bedroom_plate",
+        "x": 473,
+        "y": 291,
+        "displayWidth": 30,
+        "imagePath": "images/messy_objects/plate.png",
+        "rotation": 0
+      },
+      "bedroom_purple_top_clean": {
+        "name": "bedroom_purple_top_clean",
+        "x": 527,
+        "y": 157,
+        "displayWidth": 27,
+        "imagePath": "images/messy_objects/purple_top_clean.png",
+        "rotation": 0
+      },
+      "bedroom_toy_car": {
+        "name": "bedroom_toy_car",
+        "x": 248,
+        "y": 189,
+        "displayWidth": 28,
+        "imagePath": "images/messy_objects/red_car_toy.png",
+        "rotation": 180
+      },
+      "bedroom_shorts_clean": {
+        "name": "bedroom_shorts_clean",
+        "x": 248,
+        "y": 274,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/shorts_clean.png",
+        "rotation": 90
+      },
+      "bedroom_toy_box": {
+        "name": "bedroom_toy_box",
+        "x": 418,
+        "y": 232,
+        "displayWidth": 46,
+        "imagePath": "images/messy_objects/toy_box.png",
+        "rotation": 0
+      },
+      "bedroom_trash_1": {
+        "name": "bedroom_trash_1",
+        "x": 231,
+        "y": 315,
+        "displayWidth": 30,
+        "imagePath": "images/messy_objects/trash_1.png",
+        "rotation": 0
+      },
+      "bedroom_trash_2": {
+        "name": "bedroom_trash_2",
+        "x": 528,
+        "y": 123,
+        "displayWidth": 30,
+        "imagePath": "images/messy_objects/trash_2.png",
+        "rotation": 180
+      },
+      "bedroom_trash_3": {
+        "name": "bedroom_trash_3",
+        "x": 363,
+        "y": 222,
+        "displayWidth": 30,
+        "imagePath": "images/messy_objects/trash_3.png",
+        "rotation": 180
+      },
+      "bedroom_trash_4": {
+        "name": "bedroom_trash_4",
+        "x": 176,
+        "y": 167,
+        "displayWidth": 30,
+        "imagePath": "images/messy_objects/trash_4.png",
+        "rotation": 0
+      },
+      "bedroom_yellow_lego_toy": {
+        "name": "bedroom_yellow_lego_toy",
+        "x": 409,
+        "y": 320,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/yellow_lego_toy.png",
+        "rotation": 90
+      }
+    },
+    "exitZones": {
+      "Living Room": {
+        "x": 0,
+        "y": 300,
+        "width": 100,
+        "height": 70,
+        "description": "Exit to Living Room at bottom left (stairs area)"
+      },
+      "Bathroom": {
+        "x": 500,
+        "y": 150,
+        "width": 50,
+        "height": 80,
+        "description": "Exit to Bathroom at right side"
+      }
+    },
+    "notes": {
+      "coordinateSystem": "Top-left is (0,0), x increases right, y increases down",
+      "sizes": "displayWidth specifies the actual rendering width for sprites in pixels; height is automatically calculated from the image's aspect ratio to maintain proportions.",
+      "relativePositions": "Some items are positioned relative to others (e.g., lamp on nightstand)",
+      "wallThickness": "Top/bottom walls: 20px, bottom wall thicker: 50px for UI",
+      "playerBounds": "Player can move between x: 25 to (width-57), y: 25 to (height-97)",
+      "sizingReference": "Sizes are based on the bedroom_clean.png image proportions and should match the visual appearance in the game",
+      "exitZones": "Exit zones define where players can interact to navigate to other rooms. Coordinates are unscaled and will be scaled automatically."
+    }
+  }
+}

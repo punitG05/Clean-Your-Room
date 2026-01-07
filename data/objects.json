@@ -1,0 +1,584 @@
+{
+  "toy car": {
+    "name": "toy car",
+    "description": "A small red toy car. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/red_car_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "blue toy car": {
+    "name": "blue toy car",
+    "description": "A small blue toy car. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/blue_car_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "green toy car": {
+    "name": "green toy car",
+    "description": "A small green toy car. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/green_car_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "yellow toy car": {
+    "name": "yellow toy car",
+    "description": "A small yellow toy car. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/yellow_car_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "blue lego toy": {
+    "name": "blue lego toy",
+    "description": "A blue LEGO block. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/blue_lego_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "green lego toy": {
+    "name": "green lego toy",
+    "description": "A green LEGO block. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/green_lego_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "red lego toy": {
+    "name": "red lego toy",
+    "description": "A red LEGO block. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/red_lego_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "yellow lego toy": {
+    "name": "yellow lego toy",
+    "description": "A yellow LEGO block. It belongs in the toy bin in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "small"
+    ],
+    "imagePath": "images/messy_objects/yellow_lego_toy.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "teddy bear": {
+    "name": "teddy bear",
+    "description": "A well-loved teddy bear. It should go on the bed or in the toy bin.",
+    "canPickup": true,
+    "attributes": [
+      "toy",
+      "soft"
+    ],
+    "containedObjects": [],
+    "dropTargets": [
+      "toy bin"
+    ]
+  },
+  "dirty shirt": {
+    "name": "dirty shirt",
+    "description": "A crumpled dirty shirt. This should go in the laundry basket.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "dirty"
+    ],
+    "imagePath": "images/messy_objects/blue_shirt_dirty.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "laundry basket"
+    ]
+  },
+  "green dirty shirt": {
+    "name": "green dirty shirt",
+    "description": "A wrinkled green shirt with stains on it. It needs to go in the laundry basket.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "dirty"
+    ],
+    "imagePath": "images/messy_objects/green_shirt_dirty.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "laundry basket"
+    ]
+  },
+  "purple dirty shirt": {
+    "name": "purple dirty shirt",
+    "description": "A wrinkled purple shirt that's seen better days. It needs to go in the laundry basket.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "dirty"
+    ],
+    "imagePath": "images/messy_objects/purple_shirt_dirty.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "laundry basket"
+    ]
+  },
+  "yellow dirty shirt": {
+    "name": "yellow dirty shirt",
+    "description": "A wrinkled yellow shirt with some dirt on it. It needs to go in the laundry basket.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "dirty"
+    ],
+    "imagePath": "images/messy_objects/yellow_shirt_dirty.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "laundry basket"
+    ]
+  },
+  "dirty jeans": {
+    "name": "dirty jeans",
+    "description": "A pair of dirty jeans with grass stains. They need to go in the laundry basket.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "dirty"
+    ],
+    "imagePath": "images/messy_objects/jeans_dirty.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "laundry basket"
+    ]
+  },
+  "clean jeans": {
+    "name": "clean jeans",
+    "description": "A pair of clean jeans. These should be put away in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "clean"
+    ],
+    "imagePath": "images/messy_objects/jeans_clean.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "wardrobe"
+    ]
+  },
+  "dirty shorts": {
+    "name": "dirty shorts",
+    "description": "A pair of dirty shorts. They need to go in the laundry basket.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "dirty"
+    ],
+    "imagePath": "images/messy_objects/shorts_dirty.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "laundry basket"
+    ]
+  },
+  "clean shorts": {
+    "name": "clean shorts",
+    "description": "A pair of clean shorts. These should be put away in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "clean"
+    ],
+    "imagePath": "images/messy_objects/shorts_clean.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "wardrobe"
+    ]
+  },
+  "blue clean top": {
+    "name": "blue clean top",
+    "description": "A clean blue top. This should be put away in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "clean"
+    ],
+    "imagePath": "images/messy_objects/blue_top_clean.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "wardrobe"
+    ]
+  },
+  "green clean top": {
+    "name": "green clean top",
+    "description": "A clean green top. This should be put away in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "clean"
+    ],
+    "imagePath": "images/messy_objects/green_top_clean.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "wardrobe"
+    ]
+  },
+  "purple clean top": {
+    "name": "purple clean top",
+    "description": "A clean purple top. This should be put away in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "clean"
+    ],
+    "imagePath": "images/messy_objects/purple_top_clean.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "wardrobe"
+    ]
+  },
+  "yellow clean top": {
+    "name": "yellow clean top",
+    "description": "A clean yellow top. This should be put away in the wardrobe.",
+    "canPickup": true,
+    "attributes": [
+      "clothing",
+      "clean"
+    ],
+    "imagePath": "images/messy_objects/yellow_top_clean.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "wardrobe"
+    ]
+  },
+  "diary": {
+    "name": "diary",
+    "description": "Your personal diary. You should probably put this away somewhere safe, like in a drawer.",
+    "canPickup": true,
+    "attributes": [
+      "book",
+      "personal"
+    ],
+    "imagePath": "images/messy_objects/diary.png",
+    "containedObjects": [],
+    "dropTargets": [
+      "tall dresser"
+    ]
+  },
+  "plate": {
+    "name": "plate",
+    "description": "A dirty plate that should have been taken to the kitchen. You could put it in the trash or take it to the kitchen.",
+    "canPickup": true,
+    "attributes": [
+      "dish",
+      "mess"
+    ],
+    "imagePath": "images/messy_objects/plate.png",
+    "containedObjects": []
+  },
+  "bone": {
+    "name": "bone",
+    "description": "A dog bone. The dog would love this!",
+    "canPickup": true,
+    "attributes": [
+      "treat",
+      "bone"
+    ],
+    "containedObjects": []
+  },
+  "dog treat": {
+    "name": "dog treat",
+    "description": "A tasty dog treat from the treat jar. The dog would love this!",
+    "canPickup": true,
+    "attributes": [
+      "treat",
+      "bone"
+    ],
+    "containedObjects": []
+  },
+  "key": {
+    "name": "key",
+    "description": "A small brass key. It looks like it might fit a drawer lock.",
+    "canPickup": true,
+    "attributes": [
+      "metal",
+      "small"
+    ],
+    "containedObjects": []
+  },
+  "backpack": {
+    "name": "backpack",
+    "description": "Your school backpack. Examining it closer, you find something inside!",
+    "canPickup": true,
+    "attributes": [
+      "container"
+    ],
+    "containedObjects": [
+      {
+        "name": "comic book",
+        "description": "A classic comic book - Issue #47 of 'Super Squad'!",
+        "canPickup": true,
+        "attributes": [
+          "book",
+          "reading"
+        ],
+        "containedObjects": []
+      }
+    ]
+  },
+  "comic book": {
+    "name": "comic book",
+    "description": "A comic book your sibling has been looking for!",
+    "canPickup": true,
+    "attributes": [
+      "book",
+      "reading"
+    ],
+    "imagePath": "images/messy_objects/book_1.png",
+    "containedObjects": []
+  },
+  "broom": {
+    "name": "broom",
+    "description": "A broom for sweeping up dust and dirt.",
+    "canPickup": true,
+    "attributes": [
+      "cleaning",
+      "tool",
+      "long"
+    ],
+    "containedObjects": []
+  },
+  "open drawer": {
+    "name": "open drawer",
+    "description": "An open drawer containing a bone! The dog would love this.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "open"
+    ],
+    "containedObjects": [
+      {
+        "name": "bone",
+        "description": "A dog bone. The dog would love this!",
+        "canPickup": true,
+        "attributes": [
+          "treat"
+        ],
+        "containedObjects": []
+      }
+    ]
+  },
+  "dust pile": {
+    "name": "dust pile",
+    "description": "A pile of dust and dirt on the floor. Should be swept up!",
+    "canPickup": false,
+    "attributes": [
+      "mess",
+      "dirt"
+    ],
+    "containedObjects": []
+  },
+  "toy bin": {
+    "name": "toy bin",
+    "description": "A large plastic bin for storing toys. Drop toys here to organize them.",
+    "canPickup": false,
+    "attributes": [
+      "container",
+      "storage"
+    ],
+    "containedObjects": []
+  },
+  "laundry basket": {
+    "name": "laundry basket",
+    "description": "A laundry basket for dirty clothes. Drop clothes here.",
+    "canPickup": false,
+    "attributes": [
+      "container",
+      "storage"
+    ],
+    "containedObjects": []
+  },
+  "phone": {
+    "name": "phone",
+    "description": "Your phone on the desk. You can text Mom for hints!",
+    "canPickup": false,
+    "attributes": [
+      "electronic",
+      "hint"
+    ],
+    "containedObjects": []
+  },
+  "trash can": {
+    "name": "trash can",
+    "description": "A small grey trash can. Useful for disposing of small items.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "container",
+      "storage"
+    ],
+    "containedObjects": []
+  },
+  "desk chair": {
+    "name": "desk chair",
+    "description": "A dark brown chair tucked under your desk.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "chair"
+    ],
+    "containedObjects": []
+  },
+  "desk plant": {
+    "name": "desk plant",
+    "description": "A small potted plant on your desk. It adds a touch of green to your workspace.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "decoration"
+    ],
+    "containedObjects": []
+  },
+  "tall dresser": {
+    "name": "tall dresser",
+    "description": "A tall wooden dresser with four drawers, positioned to the right of your bed.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "container",
+      "storage"
+    ],
+    "containedObjects": []
+  },
+  "bookshelf": {
+    "name": "bookshelf",
+    "description": "A tall wooden bookshelf filled with colorful books - blue, green, purple, and red spines line the shelves.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "container",
+      "storage"
+    ],
+    "containedObjects": []
+  },
+  "potted plant": {
+    "name": "potted plant",
+    "description": "A potted plant with green leaves in a brown pot. It adds life to the room.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "decoration"
+    ],
+    "containedObjects": []
+  },
+  "coffee table": {
+    "name": "coffee table",
+    "description": "A light brown coffee table in the seating area. Perfect for placing items or playing games.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "table"
+    ],
+    "containedObjects": []
+  },
+  "sofa": {
+    "name": "sofa",
+    "description": "A light blue sofa in the seating area. A comfortable place to relax or read.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "seating"
+    ],
+    "containedObjects": []
+  },
+  "lamp2": {
+    "name": "lamp2",
+    "description": "Another desk lamp. It provides additional lighting.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "light"
+    ],
+    "containedObjects": []
+  },
+  "passage to clean bedroom": {
+    "name": "passage to clean bedroom",
+    "description": "With everything cleaned up, the path to a clean bedroom is clear!",
+    "canPickup": false,
+    "attributes": [
+      "passage"
+    ],
+    "containedObjects": []
+  },
+  "big sofa": {
+    "name": "big sofa",
+    "description": "A large, comfortable sofa perfect for relaxing or reading.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "seating"
+    ],
+    "containedObjects": []
+  },
+  "sofa right": {
+    "name": "sofa right",
+    "description": "A smaller sofa positioned to the right. It complements the main seating area.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "seating"
+    ],
+    "containedObjects": []
+  },
+  "plant": {
+    "name": "plant",
+    "description": "A potted plant that adds a touch of greenery to the room.",
+    "canPickup": false,
+    "attributes": [
+      "furniture",
+      "decoration"
+    ],
+    "containedObjects": []
+  }
+}

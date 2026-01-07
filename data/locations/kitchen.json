@@ -1,0 +1,320 @@
+{
+  "name": "kitchen",
+  "description": "The kitchen is clean and organized - unlike your room. Mom's cooking dinner.",
+  "imagePath": "images/kitchen/kitchen_background.png",
+  "isStartingLocation": false,
+  "isEndingLocation": false,
+  "objects": [
+    {
+      "name": "kitchen_trash_can",
+      "description": "A kitchen trash can. Mom keeps it spotless.",
+      "canPickup": false,
+      "attributes": [
+        "container",
+        "storage",
+        "trashcan"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_coffee_table",
+      "description": "A small coffee table near the breakfast nook.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_cabinet",
+      "description": "A kitchen cabinet with storage space.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage",
+        "cabinet"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_fridge",
+      "description": "A refrigerator. It's well-stocked with food.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_stove",
+      "description": "A kitchen stove. Mom is cooking something delicious.",
+      "canPickup": false,
+      "attributes": [
+        "furniture"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_sink",
+      "description": "A kitchen sink. It's spotlessly clean.",
+      "canPickup": false,
+      "attributes": [
+        "furniture"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_island",
+      "description": "A kitchen island with counter space.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_dining_table",
+      "description": "A dining table where the family eats meals.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_side_table",
+      "description": "A small side table in the kitchen.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_chair_left",
+      "description": "A chair on the left side of the dining table.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_chair_right",
+      "description": "A chair on the right side of the dining table.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_chair_left_2",
+      "description": "A second chair on the left side of the dining table.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_chair_right_2",
+      "description": "A second chair on the right side of the dining table.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_chair_back",
+      "description": "A chair at the back of the dining table.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_chair_front",
+      "description": "A chair at the front of the dining table.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "kitchen_microwave",
+      "description": "A kitchen microwave.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "electronic"
+      ],
+      "containedObjects": []
+    }
+  ],
+  "connections": [
+    {
+      "label": "Living Room",
+      "targetLocation": "living_room"
+    }
+  ],
+  "characters": [],
+  "coordinates": {
+    "roomDimensions": {
+      "width": 550,
+      "imagePath": "images/kitchen/kitchen_background.png",
+      "description": "Reference width in pixels; height is calculated from background image aspect ratio"
+    },
+    "walkableArea": {
+      "minX": 0,
+      "maxX": "width",
+      "minY": 110,
+      "maxY": "height-20",
+      "description": "Player can walk to left/right/bottom borders, but not at the top wall area. maxX references room width, maxY references room height."
+    },
+    "furniture": {
+      "kitchen_cabinet": {
+        "name": "kitchen_cabinet",
+        "x": 242,
+        "y": 37,
+        "displayWidth": 61,
+        "imagePath": "images/kitchen/cabinet.png"
+      },
+      "kitchen_island": {
+        "name": "kitchen_island",
+        "x": 204,
+        "y": 88,
+        "displayWidth": 164,
+        "imagePath": "images/kitchen/island.png"
+      },
+      "kitchen_sink": {
+        "name": "kitchen_sink",
+        "x": 239,
+        "y": 85,
+        "displayWidth": 68,
+        "imagePath": "images/kitchen/sink.png"
+      },
+      "kitchen_stove": {
+        "name": "kitchen_stove",
+        "x": 307,
+        "y": 78,
+        "displayWidth": 38,
+        "imagePath": "images/kitchen/stove.png"
+      },
+      "kitchen_side_table": {
+        "name": "kitchen_side_table",
+        "x": 345,
+        "y": 89,
+        "displayWidth": 51,
+        "imagePath": "images/kitchen/side_table.png"
+      },
+      "kitchen_microwave": {
+        "name": "kitchen_microwave",
+        "x": 365,
+        "y": 80,
+        "displayWidth": 25,
+        "imagePath": "images/kitchen/microwave.png"
+      },
+      "kitchen_fridge": {
+        "name": "kitchen_fridge",
+        "x": 396,
+        "y": 57,
+        "displayWidth": 47,
+        "imagePath": "images/kitchen/fridge.png"
+      },
+      "kitchen_trash_can": {
+        "name": "kitchen_trash_can",
+        "x": 375,
+        "y": 181,
+        "displayWidth": 21,
+        "imagePath": "images/kitchen/trash_can.png"
+      },
+      "kitchen_dining_table": {
+        "name": "kitchen_dining_table",
+        "x": 97,
+        "y": 145,
+        "z": 1,
+        "displayWidth": 50,
+        "imagePath": "images/kitchen/dining_table.png"
+      },
+      "kitchen_chair_right": {
+        "name": "kitchen_chair_right",
+        "x": 135,
+        "y": 152,
+        "displayWidth": 28,
+        "imagePath": "images/kitchen/chair_right.png",
+        "rotation": 180
+      },
+      "kitchen_chair_right_2": {
+        "name": "kitchen_chair_right_2",
+        "x": 135,
+        "y": 194,
+        "displayWidth": 28,
+        "imagePath": "images/kitchen/chair_right.png",
+        "rotation": 180
+      },
+      "kitchen_chair_back": {
+        "name": "kitchen_chair_back",
+        "x": 108,
+        "y": 233,
+        "displayWidth": 28,
+        "imagePath": "images/kitchen/chair_back.png"
+      },
+      "kitchen_chair_left": {
+        "name": "kitchen_chair_left",
+        "x": 80,
+        "y": 149,
+        "displayWidth": 28,
+        "imagePath": "images/kitchen/chair_left.png"
+      },
+      "kitchen_chair_left_2": {
+        "name": "kitchen_chair_left_2",
+        "x": 80,
+        "y": 193,
+        "displayWidth": 28,
+        "imagePath": "images/kitchen/chair_left.png"
+      },
+      "kitchen_chair_front": {
+        "name": "kitchen_chair_front",
+        "x": 108,
+        "y": 117,
+        "displayWidth": 28,
+        "imagePath": "images/kitchen/chair_front.png"
+      }
+    },
+    "scatteredItems": {},
+    "exitZones": {
+      "Living Room": {
+        "x": 500,
+        "y": 100,
+        "width": 100,
+        "height": 70,
+        "description": "Exit to Living Room"
+      }
+    },
+    "notes": {
+      "coordinateSystem": "Top-left is (0,0), x increases right, y increases down",
+      "sizes": "displayWidth specifies the actual rendering width for sprites in pixels; height is automatically calculated from the image's aspect ratio to maintain proportions.",
+      "relativePositions": "Some items are positioned relative to others (e.g., chairs around dining table)",
+      "wallThickness": "Top/bottom walls: 20px, bottom wall thicker: 50px for UI",
+      "playerBounds": "Player can move between x: 25 to (width-57), y: 25 to (height-97)",
+      "sizingReference": "Sizes are based on the kitchen_background.png image proportions and should match the visual appearance in the game"
+    }
+  }
+}

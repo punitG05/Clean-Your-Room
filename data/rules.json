@@ -1,0 +1,93 @@
+{
+  "useRules": [
+    {
+      "primary": "broom",
+      "secondary": "bedroom_dust_pile",
+      "resultDescription": "You sweep the dust pile into a neat pile. The floor looks much cleaner!",
+      "producedObjects": []
+    },
+    {
+      "primary": "broom",
+      "secondary": "stain",
+      "resultDescription": "You sweep the stain away. The floor looks much cleaner!",
+      "producedObjects": []
+    },
+    {
+      "primary": "clothing",
+      "secondary": "dresser",
+      "resultDescription": "You put the clothing away in the dresser. Good organization!",
+      "producedObjects": []
+    },
+    {
+      "primary": "clothing",
+      "secondary": "wardrobe",
+      "resultDescription": "You put the clothing away in the wardrobe. Nice and tidy!",
+      "producedObjects": []
+    },
+    {
+      "primary": "dirty",
+      "secondary": "laundry",
+      "resultDescription": "You put the dirty clothes in the laundry basket. Good!",
+      "producedObjects": []
+    },
+    {
+      "primary": "dirty",
+      "secondary": "laundry_bin",
+      "resultDescription": "You put the dirty clothes in the laundry bin. Good!",
+      "producedObjects": []
+    },
+    {
+      "primary": "dirty",
+      "secondary": "basket",
+      "resultDescription": "You put the dirty clothes in the laundry basket. Good!",
+      "producedObjects": []
+    },
+    {
+      "primary": "toy",
+      "secondary": "toybox",
+      "resultDescription": "You put the toy in the toy bin. All organized!",
+      "producedObjects": []
+    },
+    {
+      "primary": "dish",
+      "secondary": "cabinet",
+      "resultDescription": "You put the dish in the cabinet. Good!",
+      "producedObjects": []
+    },
+    {
+      "primary": "trash",
+      "secondary": "trashcan",
+      "resultDescription": "You throw the trash in the trash can. Much better!",
+      "producedObjects": []
+    },
+    {
+      "primary": "key",
+      "secondary": "lock",
+      "resultDescription": "You unlock the lock with the key. It clicks open and falls away!",
+      "producedObjects": []
+    }
+  ],
+  "giveRules": [
+    {
+      "characterName": "Dog",
+      "givenItem": "bone",
+      "responseText": "You give the bone to the dog. It happily takes it and settles down to chew, stopping its rampage! The dog is now calm and leaves.",
+      "rewardObjects": [],
+      "endsGame": false
+    },
+    {
+      "characterName": "Dog",
+      "givenItem": "dog treat",
+      "responseText": "You give the dog treat to the dog. It gobbles it up happily and calms down! The dog leaves satisfied.",
+      "rewardObjects": [],
+      "endsGame": false
+    },
+    {
+      "characterName": "Dog",
+      "givenItem": "treat",
+      "responseText": "You give a treat to the dog. It gobbles it up happily and calms down!",
+      "rewardObjects": [],
+      "endsGame": false
+    }
+  ]
+}

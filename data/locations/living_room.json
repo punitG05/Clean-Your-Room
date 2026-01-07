@@ -1,0 +1,582 @@
+{
+  "name": "living_room",
+  "description": "A cozy living room with comfortable seating, a coffee table, and bookshelves. Natural light streams through the windows.",
+  "imagePath": "images/living room/living_room_background.png",
+  "isStartingLocation": false,
+  "isEndingLocation": false,
+  "objects": [
+    {
+      "name": "living_room_big_sofa",
+      "description": "A large, comfortable sofa perfect for relaxing or reading.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "seating"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_sofa_right",
+      "description": "A smaller sofa positioned to the right. It complements the main seating area.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "seating"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_sofa_left",
+      "description": "A smaller sofa positioned to the left. It complements the main seating area.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "seating"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_coffee_table",
+      "description": "A coffee table in the center of the seating area. Perfect for placing items or displaying decorations.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_shelf3",
+      "description": "Tall bookshelf filled with books of various sizes and colors.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_shelf4",
+      "description": "Tall bookshelf filled with books of various sizes and colors.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_shelf5",
+      "description": "Tall bookshelf filled with books of various sizes and colors.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_desk",
+      "description": "A wooden desk in the corner. It's a quiet spot for work or study.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "desk"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_desk_chair",
+      "description": "A chair positioned at the desk.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "chair"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_plant",
+      "description": "A potted plant that adds a touch of greenery to the room.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_trash_can",
+      "description": "A small trash can for disposing of items.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage",
+        "trashcan"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_border",
+      "description": "A decorative border element.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_blue_toy_car",
+      "description": "A small blue toy car.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_trash_7",
+      "description": "A piece of trash.",
+      "canPickup": true,
+      "attributes": [
+        "mess",
+        "trash"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_book_4",
+      "description": "A book.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_shorts_dirty",
+      "description": "A pair of dirty shorts.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_key",
+      "description": "A key.",
+      "canPickup": true,
+      "attributes": [
+        "key",
+        "small"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_plate",
+      "description": "A dirty plate.",
+      "canPickup": true,
+      "attributes": [
+        "dish",
+        "mess"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_book_1",
+      "description": "A book.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_book_6",
+      "description": "A book.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_yellow_top_clean",
+      "description": "A clean yellow top.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "clean"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_trash_6",
+      "description": "A piece of trash.",
+      "canPickup": true,
+      "attributes": [
+        "mess",
+        "trash"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_book_2",
+      "description": "A book.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_brown_stain_7",
+      "description": "A brown stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "mess",
+        "stain"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_red_toy_car",
+      "description": "A small red toy car.",
+      "canPickup": true,
+      "attributes": [
+        "toy",
+        "small"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_trash_5",
+      "description": "A piece of trash.",
+      "canPickup": true,
+      "attributes": [
+        "mess",
+        "trash"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_book_3",
+      "description": "A book.",
+      "canPickup": true,
+      "attributes": [
+        "book",
+        "reading"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_green_top_clean",
+      "description": "A clean green top.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "clean"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_brown_stain_8",
+      "description": "A brown stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "mess",
+        "stain"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "living_room_bone",
+      "description": "A dog bone. The dog would love this!",
+      "canPickup": true,
+      "attributes": [
+        "treat",
+        "bone"
+      ],
+      "containedObjects": []
+    }
+  ],
+  "connections": [
+    {
+      "label": "Bedroom",
+      "targetLocation": "bedroom"
+    },
+    {
+      "label": "Kitchen",
+      "targetLocation": "kitchen"
+    }
+  ],
+  "characters": [],
+  "coordinates": {
+    "roomDimensions": {
+      "width": 550,
+      "imagePath": "images/living room/living_room_background.png",
+      "description": "Reference width in pixels; height is calculated from background image aspect ratio"
+    },
+    "walkableArea": {
+      "minX": 0,
+      "maxX": "width",
+      "minY": 40,
+      "maxY": "height-6",
+      "description": "Player can walk to left/right/bottom borders, but not at the top wall area. maxX references room width, maxY references room height."
+    },
+    "furniture": {
+      "shelf3": {
+        "name": "bookshelf",
+        "x": 127,
+        "y": 58,
+        "displayWidth": 52,
+        "imagePath": "images/living room/bookshelf_3.png"
+      },
+      "shelf4": {
+        "name": "bookshelf",
+        "x": 185,
+        "y": 58,
+        "displayWidth": 52,
+        "imagePath": "images/living room/bookshelf_4.png"
+      },
+      "shelf5": {
+        "name": "bookshelf",
+        "x": 242,
+        "y": 58,
+        "displayWidth": 52,
+        "imagePath": "images/living room/bookshelf_5.png"
+      },
+      "living_room_plant": {
+        "name": "living_room_plant",
+        "x": 304,
+        "y": 75,
+        "displayWidth": 38,
+        "imagePath": "images/living room/plant.png",
+        "z": 1
+      },
+      "living_room_big_sofa": {
+        "name": "living_room_big_sofa",
+        "x": 158,
+        "y": 149,
+        "displayWidth": 71,
+        "imagePath": "images/living room/big_sofa.png",
+        "z": 1
+      },
+      "living_room_coffee_table": {
+        "name": "living_room_coffee_table",
+        "x": 160,
+        "y": 215,
+        "displayWidth": 63,
+        "imagePath": "images/living room/coffee_table.png",
+        "z": 2
+      },
+      "living_room_sofa_right": {
+        "name": "living_room_sofa_right",
+        "x": 252,
+        "y": 222,
+        "displayWidth": 36,
+        "imagePath": "images/living room/sofa_right.png",
+        "z": 1
+      },
+      "living_room_sofa_left": {
+        "name": "living_room_sofa_left",
+        "x": 93,
+        "y": 220,
+        "displayWidth": 36,
+        "imagePath": "images/living room/sofa_left.png",
+        "z": 1
+      },
+      "living_room_desk": {
+        "name": "living_room_desk",
+        "x": 464,
+        "y": 88,
+        "displayWidth": 50,
+        "imagePath": "images/living room/desk.png"
+      },
+      "living_room_desk_chair": {
+        "name": "living_room_desk_chair",
+        "x": 432,
+        "y": 99,
+        "displayWidth": 28,
+        "imagePath": "images/living room/desk_chair.png"
+      },
+      "living_room_border": {
+        "name": "living_room_border",
+        "x": 399,
+        "y": 183,
+        "displayWidth": 124,
+        "imagePath": "images/living room/border.png"
+      }
+    },
+    "scatteredItems": {
+      "living_room_blue_toy_car": {
+        "name": "living_room_blue_toy_car",
+        "x": 69,
+        "y": 181,
+        "displayWidth": 23,
+        "imagePath": "images/messy_objects/blue_car_toy.png"
+      },
+      "living_room_book_1": {
+        "name": "living_room_book_1",
+        "x": 251,
+        "y": 183,
+        "displayWidth": 15,
+        "imagePath": "images/messy_objects/book_1.png",
+        "rotation": 90
+      },
+      "living_room_book_2": {
+        "name": "living_room_book_2",
+        "x": 380,
+        "y": 291,
+        "displayWidth": 15,
+        "imagePath": "images/messy_objects/book_2.png"
+      },
+      "living_room_book_3": {
+        "name": "living_room_book_3",
+        "x": 400,
+        "y": 103,
+        "displayWidth": 15,
+        "imagePath": "images/messy_objects/book_3.png",
+        "rotation": 90
+      },
+      "living_room_book_4": {
+        "name": "living_room_book_4",
+        "x": 66,
+        "y": 220,
+        "displayWidth": 15,
+        "imagePath": "images/messy_objects/book_4.png"
+      },
+      "living_room_book_6": {
+        "name": "living_room_book_6",
+        "x": 284,
+        "y": 278,
+        "displayWidth": 15,
+        "imagePath": "images/messy_objects/book_2.png"
+      },
+      "living_room_brown_stain_7": {
+        "name": "living_room_brown_stain_7",
+        "x": 333,
+        "y": 227,
+        "displayWidth": 45,
+        "imagePath": "images/messy_objects/brown_stain_1.png"
+      },
+      "living_room_brown_stain_8": {
+        "name": "living_room_brown_stain_8",
+        "x": 181,
+        "y": 141,
+        "displayWidth": 36,
+        "imagePath": "images/messy_objects/brown_stain_2.png"
+      },
+      "living_room_green_top_clean": {
+        "name": "living_room_green_top_clean",
+        "x": 332,
+        "y": 124,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/green_top_clean.png"
+      },
+      "living_room_key": {
+        "name": "living_room_key",
+        "x": 114,
+        "y": 275,
+        "displayWidth": 20,
+        "imagePath": "images/messy_objects/key.png"
+      },
+      "living_room_plate": {
+        "name": "living_room_plate",
+        "x": 163,
+        "y": 225,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/plate.png"
+      },
+      "living_room_red_toy_car": {
+        "name": "living_room_red_toy_car",
+        "x": 426,
+        "y": 151,
+        "displayWidth": 23,
+        "imagePath": "images/messy_objects/red_car_toy.png"
+      },
+      "living_room_shorts_dirty": {
+        "name": "living_room_shorts_dirty",
+        "x": 70,
+        "y": 274,
+        "displayWidth": 19,
+        "imagePath": "images/messy_objects/shorts_dirty.png"
+      },
+      "living_room_trash_5": {
+        "name": "living_room_trash_5",
+        "x": 468,
+        "y": 117,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/trash_3.png"
+      },
+      "living_room_trash_6": {
+        "name": "living_room_trash_6",
+        "x": 345,
+        "y": 276,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/trash_2.png"
+      },
+      "living_room_trash_7": {
+        "name": "living_room_trash_7",
+        "x": 99,
+        "y": 192,
+        "displayWidth": 25,
+        "imagePath": "images/messy_objects/trash_1.png"
+      },
+      "living_room_yellow_top_clean": {
+        "name": "living_room_yellow_top_clean",
+        "x": 260,
+        "y": 283,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/yellow_top_clean.png"
+      },
+      "living_room_bone": {
+        "name": "living_room_bone",
+        "x": 220,
+        "y": 240,
+        "z": 1,
+        "displayWidth": 20,
+        "imagePath": "images/messy_objects/bone.png",
+        "rotation": 0
+      }
+    },
+    "exitZones": {
+      "Bedroom": {
+        "x": 350,
+        "y": 300,
+        "width": 42,
+        "height": 30,
+        "description": "Exit to Bedroom at bottom left (stairs area)"
+      },
+      "Kitchen": {
+        "x": 50,
+        "y": 125,
+        "width": 42,
+        "height": 30,
+        "description": "Exit to Kitchen at bottom right"
+      }
+    },
+    "notes": {
+      "coordinateSystem": "Top-left is (0,0), x increases right, y increases down",
+      "sizes": "displayWidth specifies the actual rendering width for sprites in pixels; height is automatically calculated from the image's aspect ratio to maintain proportions.",
+      "zCoordinate": "Higher z values render on top (e.g., items on tables have z: 1 or higher)",
+      "relativePositions": "Some items are positioned relative to others (e.g., chairs around desk)",
+      "wallThickness": "Top/bottom walls: 20px, bottom wall thicker: 50px for UI",
+      "playerBounds": "Player can move between x: 25 to (width-57), y: 25 to (height-97)",
+      "sizingReference": "Sizes are based on the living_room_background.png image proportions and should match the visual appearance in the game",
+      "exitZones": "Exit zones define where players can interact to navigate to other rooms. Coordinates are unscaled and will be scaled automatically.",
+      "conversionNote": "Coordinates converted from design tool format (room origin: left: -2201px, top: 1479px) to game coordinate system"
+    }
+  }
+}

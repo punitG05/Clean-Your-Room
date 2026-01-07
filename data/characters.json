@@ -1,0 +1,35 @@
+{
+  "Mom": {
+    "name": "Mom",
+    "description": "Your mom, looking expectantly at the mess in your room.",
+    "canPickup": false,
+    "attributes": [],
+    "containedObjects": [],
+    "phrases": [
+      "Mom says: 'This room is a disaster! You better clean it up before dinner.'",
+      "Mom says: 'I see some progress, but there's still a lot to do!'",
+      "Mom says: 'Don't forget to put your toys in the closet!'",
+      "Mom says: 'Don't forget to organize your toys!'",
+      "Mom says: 'Keep going, you're almost there!'"
+    ],
+    "wantedKeys": []
+  },
+  "Dog": {
+    "name": "Dog",
+    "description": "Your playful dog, wagging its tail. It keeps knocking things over and making a mess!",
+    "canPickup": false,
+    "attributes": [],
+    "containedObjects": [],
+    "phrases": [
+      "*The dog barks excitedly and runs around, knocking over more toys!*",
+      "*Woof woof! The dog looks at you with big eyes.*",
+      "*The dog sniffs around, looking for something.*"
+    ],
+    "wantedKeys": [
+      "bone",
+      "treat"
+    ],
+    "imagePath": "images/dog/dog_walk_left_1.png",
+    "hasDirectionalImages": true
+  }
+}

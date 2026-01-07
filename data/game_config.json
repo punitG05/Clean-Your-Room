@@ -1,0 +1,11 @@
+{
+  "startingLocation": "bedroom",
+  "startingMessage": "Welcome to 'Clean Your Room'!\n\nYour mom has given you an ultimatum: clean your room before dinner, or no dessert!\nYou look around at the mess - toys scattered everywhere, clothes on the floor, and your pet dog making things worse.\n\nCan you clean everything up in time?\n\nType commands to interact with the world. Good luck!",
+  "startingInventory": [],
+  "dataFiles": {
+    "locations": "locations/",
+    "characters": "characters.json",
+    "rules": "rules.json"
+  }
+}
+

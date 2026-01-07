@@ -1,0 +1,356 @@
+{
+  "name": "bathroom",
+  "description": "A small but functional bathroom with a sink, mirror, and shower. Towels hang on hooks and personal care items are scattered about.",
+  "imagePath": "images/bathroom/bathroom_background.png",
+  "isStartingLocation": false,
+  "isEndingLocation": false,
+  "objects": [
+    {
+      "name": "bathroom_sink_counter",
+      "description": "A bathroom sink counter with a mirror above it.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "sink"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_toilet",
+      "description": "A standard bathroom toilet.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "toilet"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_trash",
+      "description": "A small bathroom trash can.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "container",
+        "storage"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_table",
+      "description": "A small table in the bathroom.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "table"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_toilet_paper",
+      "description": "A roll of toilet paper.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_toilet_paper_right",
+      "description": "A roll of toilet paper.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_bathtub",
+      "description": "A bathtub for bathing.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "bathtub"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_soap",
+      "description": "A bar of soap.",
+      "canPickup": false,
+      "attributes": [
+        "furniture",
+        "decoration"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_green_stain_1",
+      "description": "A green stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_green_stain_2",
+      "description": "A green stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_green_stain_3",
+      "description": "A green stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_green_stain_4",
+      "description": "A green stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_green_stain_5",
+      "description": "A green stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_green_stain_6",
+      "description": "A green stain on the floor.",
+      "canPickup": false,
+      "attributes": [
+        "stain",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_purple_shirt_dirty",
+      "description": "A dirty purple shirt.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_yellow_shirt_dirty",
+      "description": "A dirty yellow shirt.",
+      "canPickup": true,
+      "attributes": [
+        "clothing",
+        "dirty",
+        "messy"
+      ],
+      "containedObjects": []
+    },
+    {
+      "name": "bathroom_broom",
+      "description": "A broom for sweeping up dust and dirt.",
+      "canPickup": true,
+      "attributes": [
+        "cleaning",
+        "tool",
+        "long",
+        "broom"
+      ],
+      "containedObjects": []
+    }
+  ],
+  "connections": [
+    {
+      "label": "Bedroom",
+      "targetLocation": "bedroom"
+    }
+  ],
+  "characters": [],
+  "coordinates": {
+    "roomDimensions": {
+      "width": 550,
+      "imagePath": "images/bathroom/bathroom_background.png",
+      "description": "Reference width in pixels; height is calculated from background image aspect ratio"
+    },
+    "walkableArea": {
+      "minX": 0,
+      "maxX": "width",
+      "minY": 69,
+      "maxY": "height-15",
+      "description": "Player can walk around the bathroom floor"
+    },
+    "furniture": {
+      "bathroom_sink_counter": {
+        "name": "bathroom_sink_counter",
+        "x": 124,
+        "y": 83,
+        "displayWidth": 113,
+        "imagePath": "images/bathroom/sink_counter.png"
+      },
+      "bathroom_toilet": {
+        "name": "bathroom_toilet",
+        "x": 285,
+        "y": 80,
+        "displayWidth": 30,
+        "imagePath": "images/bathroom/toilet.png"
+      },
+      "bathroom_trash": {
+        "name": "bathroom_trash",
+        "x": 259,
+        "y": 91,
+        "displayWidth": 21,
+        "imagePath": "images/bathroom/trash_can.png"
+      },
+      "bathroom_table": {
+        "name": "bathroom_table",
+        "x": 322,
+        "y": 92,
+        "displayWidth": 50,
+        "imagePath": "images/bathroom/table.png"
+      },
+      "bathroom_toilet_paper": {
+        "name": "bathroom_toilet_paper",
+        "x": 327,
+        "y": 87,
+        "displayWidth": 17,
+        "imagePath": "images/bathroom/toilet_paper.png"
+      },
+      "bathroom_toilet_paper_right": {
+        "name": "bathroom_toilet_paper_right",
+        "x": 345,
+        "y": 87,
+        "displayWidth": 17,
+        "imagePath": "images/bathroom/toilet_paper_1.png"
+      },
+      "bathroom_bathtub": {
+        "name": "bathroom_bathtub",
+        "x": 399,
+        "y": 92,
+        "displayWidth": 92,
+        "imagePath": "images/bathroom/bathtub.png"
+      },
+      "bathroom_soap": {
+        "name": "bathroom_soap",
+        "x": 172,
+        "y": 76,
+        "displayWidth": 14,
+        "imagePath": "images/bathroom/soap.png"
+      }
+    },
+    "scatteredItems": {
+      "bathroom_green_stain_1": {
+        "name": "bathroom_green_stain_1",
+        "x": 433,
+        "y": 230,
+        "displayWidth": 45,
+        "imagePath": "images/messy_objects/green_stain_1.png",
+        "rotation": 0
+      },
+      "bathroom_green_stain_2": {
+        "name": "bathroom_green_stain_2",
+        "x": 322,
+        "y": 281,
+        "displayWidth": 45,
+        "imagePath": "images/messy_objects/green_stain_2.png",
+        "rotation": 180
+      },
+      "bathroom_green_stain_3": {
+        "name": "bathroom_green_stain_3",
+        "x": 248,
+        "y": 219,
+        "displayWidth": 36,
+        "imagePath": "images/messy_objects/green_stain_3.png",
+        "rotation": 0
+      },
+      "bathroom_green_stain_4": {
+        "name": "bathroom_green_stain_4",
+        "x": 297,
+        "y": 183,
+        "displayWidth": 33,
+        "imagePath": "images/messy_objects/green_stain_4.png",
+        "rotation": 180
+      },
+      "bathroom_green_stain_5": {
+        "name": "bathroom_green_stain_5",
+        "x": 175,
+        "y": 279,
+        "displayWidth": 36,
+        "imagePath": "images/messy_objects/green_stain_3.png",
+        "rotation": 0
+      },
+      "bathroom_green_stain_6": {
+        "name": "bathroom_green_stain_6",
+        "x": 91,
+        "y": 219,
+        "displayWidth": 33,
+        "imagePath": "images/messy_objects/green_stain_4.png",
+        "rotation": 180
+      },
+      "bathroom_purple_shirt_dirty": {
+        "name": "bathroom_purple_shirt_dirty",
+        "x": 362,
+        "y": 153,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/purple_shirt_dirty.png",
+        "rotation": 0
+      },
+      "bathroom_yellow_shirt_dirty": {
+        "name": "bathroom_yellow_shirt_dirty",
+        "x": 81,
+        "y": 106,
+        "displayWidth": 22,
+        "imagePath": "images/messy_objects/yellow_shirt_dirty.png",
+        "rotation": 0
+      },
+      "bathroom_broom": {
+        "name": "bathroom_broom",
+        "x": 300,
+        "y": 200,
+        "displayWidth": 20,
+        "imagePath": "images/messy_objects/broom.png",
+        "rotation": 0
+      }
+    },
+    "exitZones": {
+      "Bedroom": {
+        "x": 0,
+        "y": 96,
+        "width": 110,
+        "height": 69,
+        "description": "Exit to Bedroom"
+      }
+    },
+    "notes": {
+      "coordinateSystem": "Top-left is (0,0), x increases right, y increases down",
+      "sizes": "displayWidth specifies the actual rendering width for sprites in pixels; height is automatically calculated from the image's aspect ratio to maintain proportions.",
+      "relativePositions": "Some items are positioned relative to others",
+      "wallThickness": "Top/bottom walls: 20px, bottom wall thicker: 50px for UI",
+      "playerBounds": "Player can move between x: 25 to (width-57), y: 25 to (height-97)",
+      "sizingReference": "Sizes are based on the bathroom_background.png image proportions and should match the visual appearance in the game",
+      "exitZones": "Exit zones define where players can interact to navigate to other rooms. Coordinates are unscaled and will be scaled automatically.",
+      "conversionNote": "Coordinates converted from design tool format (room origin: left: 591px, top: 1484px) to game coordinate system, scaled to width 550"
+    }
+  }
+}
